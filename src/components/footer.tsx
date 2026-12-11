@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import {brandName,thaiBrandName} from '@/lib/data';
 export default function Footer(){
   return (
@@ -6,7 +7,9 @@ export default function Footer(){
       <div className="container">
         <div className="footer-main">
           <div>
-            <Link href="/" className="footer-logo">{brandName}</Link>
+            <Link href="/" className="footer-logo" aria-label={`${brandName} home`}>
+              <Image src="/kaonarbrand-logo.png" alt={brandName} width={1009} height={445}/>
+            </Link>
             <p>{thaiBrandName}<br />Independent fashion.</p>
           </div>
           <div className="footer-columns">

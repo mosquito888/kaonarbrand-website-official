@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import Image from 'next/image';
 import {usePathname} from 'next/navigation';
 import {useState} from 'react';
 import {Menu,X,ArrowUpRight} from 'lucide-react';
@@ -10,6 +11,7 @@ export default function Header(){
   const nav=[
     {href:'/',label:'Discover'},
     {href:'/#products',label:'New Arrivals'},
+    {href:'/#brand',label:'Our Story'},
     {href:'/#brands',label:'Brands'},
     {href:'/shop/kaonarbrand',label:'Journal'},
     {href:'/seller',label:'For Sellers'}
@@ -18,7 +20,9 @@ export default function Header(){
     <div className="announcement">THAILAND — NEW SEASON EDIT <ArrowUpRight size={12}/></div>
     <header className="site-header">
       <div className="container nav-wrap">
-        <Link href="/" className="logo" onClick={()=>setMenu(false)}>{brandName}</Link>
+        <Link href="/" className="logo" aria-label={`${brandName} home`} onClick={()=>setMenu(false)}>
+          <Image src="/kaonarbrand-logo.png" alt={brandName} width={1009} height={445}/>
+        </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {nav.map(n=><Link className={pathname===n.href?'active':''} key={n.href} href={n.href}>{n.label}</Link>)}
         </nav>
