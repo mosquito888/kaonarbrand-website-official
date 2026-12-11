@@ -1,0 +1,1 @@
+Catalog snapshot: 2026-12-11. Eight accessible recommended listings out of 18 reported by Shopee. Images are remote Shopee CDN URLs. Prices may vary. Purchase and size selection occur on Shopee. No live synchronization. Editorial imagery remains original. Run npm ci and npm run build to verify locally.
